@@ -1,0 +1,406 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Exception10",
+            "request": "launch",
+            "mainClass": "Exception10",
+            "projectName": "shreynigam"
+        },
+        {
+            "type": "java",
+            "name": "Demo90",
+            "request": "launch",
+            "mainClass": "Demo90",
+            "projectName": "shreynigam"
+        },
+        {
+            "type": "java",
+            "name": "Exception7",
+            "request": "launch",
+            "mainClass": "Exception7",
+            "projectName": "shreynigam"
+        },
+        {
+            "type": "java",
+            "name": "Ops88",
+            "request": "launch",
+            "mainClass": "Ops88",
+            "projectName": "shreynigam"
+        },
+        {
+            "type": "java",
+            "name": "Ops89",
+            "request": "launch",
+            "mainClass": "Ops89",
+            "projectName": "shreynigam"
+        },
+        {
+            "type": "java",
+            "name": "Exception4",
+            "request": "launch",
+            "mainClass": "Exception4",
+            "projectName": "shreynigam"
+        },
+        {
+            "type": "java",
+            "name": "Exception2",
+            "request": "launch",
+            "mainClass": "Exception2",
+            "projectName": "shreynigam"
+        },
+        {
+            "type": "java",
+            "name": "Exception1",
+            "request": "launch",
+            "mainClass": "Exception1",
+            "projectName": "shreynigam"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "Main",
+            "projectName": "shreynigam"
+        },
+        {
+            "type": "java",
+            "name": "Beta",
+            "request": "launch",
+            "mainClass": "Beta",
+            "projectName": "shreynigam"
+        },
+        {
+            "type": "java",
+            "name": "Demo",
+            "request": "launch",
+            "mainClass": "Demo",
+            "projectName": "shreynigam"
+        },
+        {
+            "type": "java",
+            "name": "Beta",
+            "request": "launch",
+            "mainClass": "Beta",
+            "projectName": "shreynigam_9cffb3a6"
+        },
+        {
+            "type": "java",
+            "name": "p2",
+            "request": "launch",
+            "mainClass": "p2",
+            "projectName": "shreynigam_9cffb3a6"
+        },
+        {
+            "type": "java",
+            "name": "p1",
+            "request": "launch",
+            "mainClass": "p1",
+            "projectName": "shreynigam_9cffb3a6"
+        },
+        {
+            "type": "java",
+            "name": "Ex10",
+            "request": "launch",
+            "mainClass": "Ex10",
+            "projectName": "shreynigam_9cffb3a6"
+        },
+        {
+            "type": "java",
+            "name": "For9",
+            "request": "launch",
+            "mainClass": "For9",
+            "projectName": "shreynigam_9cffb3a6"
+        },
+        {
+            "type": "java",
+            "name": "For8",
+            "request": "launch",
+            "mainClass": "For8",
+            "projectName": "shreynigam_9cffb3a6"
+        },
+        {
+            "type": "java",
+            "name": "P3",
+            "request": "launch",
+            "mainClass": "P3",
+            "projectName": "shreynigam_9cffb3a6"
+        },
+        {
+            "type": "java",
+            "name": "P2",
+            "request": "launch",
+            "mainClass": "do_while.P2",
+            "projectName": "shreynigam_9cffb3a6"
+        },
+        {
+            "type": "java",
+            "name": "main",
+            "request": "launch",
+            "mainClass": "main",
+            "projectName": "shreynigam_9cffb3a6"
+        },
+        {
+            "type": "java",
+            "name": "P1",
+            "request": "launch",
+            "mainClass": "P1",
+            "projectName": "shreynigam_9cffb3a6"
+        },
+        {
+            "type": "java",
+            "name": "Patternloop21",
+            "request": "launch",
+            "mainClass": "Patternloop21",
+            "projectName": "shreynigam_9cffb3a6"
+        },
+        {
+            "type": "java",
+            "name": "Patternloop20",
+            "request": "launch",
+            "mainClass": "Patternloop20",
+            "projectName": "shreynigam_9cffb3a6"
+        },
+        {
+            "type": "java",
+            "name": "Patternloop19",
+            "request": "launch",
+            "mainClass": "Patternloop19",
+            "projectName": "shreynigam_9cffb3a6"
+        },
+        {
+            "type": "java",
+            "name": "Patternloop18",
+            "request": "launch",
+            "mainClass": "Patternloop18",
+            "projectName": "shreynigam_9cffb3a6"
+        },
+        {
+            "type": "java",
+            "name": "Patternloop17",
+            "request": "launch",
+            "mainClass": "Patternloop17",
+            "projectName": "shreynigam_9cffb3a6"
+        },
+        {
+            "type": "java",
+            "name": "Patternloop16",
+            "request": "launch",
+            "mainClass": "Patternloop16",
+            "projectName": "shreynigam_9cffb3a6"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "ABCloop",
+            "request": "launch",
+            "mainClass": "ABCloop",
+            "projectName": "shreynigam_9cffb3a6"
+        },
+        {
+            "type": "java",
+            "name": "Ex2",
+            "request": "launch",
+            "mainClass": "Ex2",
+            "projectName": "shreynigam_9cffb3a6"
+        },
+        {
+            "type": "java",
+            "name": "Ex3",
+            "request": "launch",
+            "mainClass": "Ex3",
+            "projectName": "shreynigam_9cffb3a6"
+        },
+        {
+            "type": "java",
+            "name": "Ex4",
+            "request": "launch",
+            "mainClass": "Ex4",
+            "projectName": "shreynigam_9cffb3a6"
+        },
+        {
+            "type": "java",
+            "name": "Ex5",
+            "request": "launch",
+            "mainClass": "Ex5",
+            "projectName": "shreynigam_9cffb3a6"
+        },
+        {
+            "type": "java",
+            "name": "Ex6",
+            "request": "launch",
+            "mainClass": "Ex6",
+            "projectName": "shreynigam_9cffb3a6"
+        },
+        {
+            "type": "java",
+            "name": "For1",
+            "request": "launch",
+            "mainClass": "For1",
+            "projectName": "shreynigam_9cffb3a6"
+        },
+        {
+            "type": "java",
+            "name": "For2",
+            "request": "launch",
+            "mainClass": "For2",
+            "projectName": "shreynigam_9cffb3a6"
+        },
+        {
+            "type": "java",
+            "name": "For3",
+            "request": "launch",
+            "mainClass": "For3",
+            "projectName": "shreynigam_9cffb3a6"
+        },
+        {
+            "type": "java",
+            "name": "For5",
+            "request": "launch",
+            "mainClass": "For5",
+            "projectName": "shreynigam_9cffb3a6"
+        },
+        {
+            "type": "java",
+            "name": "For6",
+            "request": "launch",
+            "mainClass": "For6",
+            "projectName": "shreynigam_9cffb3a6"
+        },
+        {
+            "type": "java",
+            "name": "For7",
+            "request": "launch",
+            "mainClass": "For7",
+            "projectName": "shreynigam_9cffb3a6"
+        },
+        {
+            "type": "java",
+            "name": "Loop",
+            "request": "launch",
+            "mainClass": "Loop",
+            "projectName": "shreynigam_9cffb3a6"
+        },
+        {
+            "type": "java",
+            "name": "Month",
+            "request": "launch",
+            "mainClass": "Month",
+            "projectName": "shreynigam_9cffb3a6"
+        },
+        {
+            "type": "java",
+            "name": "Patternloop",
+            "request": "launch",
+            "mainClass": "Patternloop",
+            "projectName": "shreynigam_9cffb3a6"
+        },
+        {
+            "type": "java",
+            "name": "Patternloop10",
+            "request": "launch",
+            "mainClass": "Patternloop10",
+            "projectName": "shreynigam_9cffb3a6"
+        },
+        {
+            "type": "java",
+            "name": "Patternloop11",
+            "request": "launch",
+            "mainClass": "Patternloop11",
+            "projectName": "shreynigam_9cffb3a6"
+        },
+        {
+            "type": "java",
+            "name": "Patternloop12",
+            "request": "launch",
+            "mainClass": "Patternloop12",
+            "projectName": "shreynigam_9cffb3a6"
+        },
+        {
+            "type": "java",
+            "name": "Patternloop13",
+            "request": "launch",
+            "mainClass": "Patternloop13",
+            "projectName": "shreynigam_9cffb3a6"
+        },
+        {
+            "type": "java",
+            "name": "Patternloop2",
+            "request": "launch",
+            "mainClass": "Patternloop2",
+            "projectName": "shreynigam_9cffb3a6"
+        },
+        {
+            "type": "java",
+            "name": "Patternloop3",
+            "request": "launch",
+            "mainClass": "Patternloop3",
+            "projectName": "shreynigam_9cffb3a6"
+        },
+        {
+            "type": "java",
+            "name": "Patternloop4",
+            "request": "launch",
+            "mainClass": "Patternloop4",
+            "projectName": "shreynigam_9cffb3a6"
+        },
+        {
+            "type": "java",
+            "name": "Patternloop5",
+            "request": "launch",
+            "mainClass": "Patternloop5",
+            "projectName": "shreynigam_9cffb3a6"
+        },
+        {
+            "type": "java",
+            "name": "Patternloop6",
+            "request": "launch",
+            "mainClass": "Patternloop6",
+            "projectName": "shreynigam_9cffb3a6"
+        },
+        {
+            "type": "java",
+            "name": "Patternloop7",
+            "request": "launch",
+            "mainClass": "Patternloop7",
+            "projectName": "shreynigam_9cffb3a6"
+        },
+        {
+            "type": "java",
+            "name": "Patternloop8",
+            "request": "launch",
+            "mainClass": "Patternloop8",
+            "projectName": "shreynigam_9cffb3a6"
+        },
+        {
+            "type": "java",
+            "name": "Patternloop9",
+            "request": "launch",
+            "mainClass": "Patternloop9",
+            "projectName": "shreynigam_9cffb3a6"
+        },
+        {
+            "type": "java",
+            "name": "Season",
+            "request": "launch",
+            "mainClass": "Season",
+            "projectName": "shreynigam_9cffb3a6"
+        },
+        {
+            "type": "java",
+            "name": "Shapes",
+            "request": "launch",
+            "mainClass": "Shapes",
+            "projectName": "shreynigam_9cffb3a6"
+        }
+    ]
+}
