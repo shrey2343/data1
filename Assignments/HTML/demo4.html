@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Registration Form</h1>
+    <form  action="register.js" method="get">
+        <div>
+        <label for="n1"> Enter your Name : </label>
+        <input type="text" id="n1" name="username" placeholder="Enter your name here!!">
+        </div>
+
+        <div>
+        <label for="n2"> Enter your Email : </label>
+        <input type="text" id="n2" name="usermail" placeholder="Enter your Email here!!">
+        </div>
+        <div>
+            <label for="n3">Enter your DOB : </label>
+            <input type="date" id="n3" name="userdob">
+        </div>
+
+        <div>
+            <label> Gender : </label>
+            Male<input type="radio" name="mygender" checked>
+            Female<input type="radio" name="mygender" >
+            Others<input type="radio" name="mygender" >
+        </div>
+
+        <div>
+            <label> Hobbies : </label>
+            <input type="checkbox" name="h1">Dancing
+            <input type="checkbox" name="h1"> Music
+            <input type="checkbox" name="h1">Coding
+        </div>
+
+        <div>
+            <label>Select Course : </label>
+            <select name="mycourse">
+                <option>BTech</option>
+                <option>MBA</option>
+                <option>MS</option>/.
+            </select>
+            </div>
+
+            <div>
+                <label> Enter your Experience : </label>
+                <textarea name="myexp" cols="20" rows="5" placeholder="Enter your experience here!!"></textarea>
+            </div>
+
+            <div>
+                <input type="submit" value="Register">
+                <input type="reset" value="Reset">
+            </div>
+    </form>
+</body>
+</html>

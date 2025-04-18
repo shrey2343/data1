@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="feedback.js">
+        <h1>Feedback Form</h1>
+        <table>
+            <tr>
+                <td><label> Event Name : </label></td>
+                <td><input type="text" name="n1" placeholder="Enter Event Name"></td>
+            </tr>
+            <tr>
+                <td><label>Enter Your Name : </label></td>
+                <td><input type="text" name="n2" placeholder="Enter Your Name"></td>
+            </tr>
+            <td>Rating for Event : </td>
+            <td>
+                <select name="Rating" required>
+                    <option value="Excellent">Excellent</option>
+                    <option value="Good">Good</option>
+                    <option value="Average">Average</option>
+                    <option value="Poor">Poor</option>
+            </td>
+            <tr>
+                <td><label>Would You Recommend this event to others ? (Yes/No) :</label></td>
+                <td><input type="radio" id="Yes" name="choice" value="Yes">
+                <label for="Yes"> Yes</label>
+
+                <input type="radio" id="No" name="choice" value="No">
+                <label for="No"> No</label></td>
+            </td>
+            </tr>
+            <div>
+            <tr>
+                <td><label>Your Feedback : </label></td>
+                <td><textarea name="feedback" cols="20" rows="5" placeholder="Enter your feedback here!!"></textarea></td>
+            </tr>
+    </div>
+            <tr>
+                <td><input type="submit" value="Submit"></td>
+                <td><input type="reset" value="Reset"></td>
+        </table>
+    </form>
+</body>
+</html>

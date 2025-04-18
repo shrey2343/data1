@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="register.js">
+        <h1>Bus Ticket Booking App</h1>
+        <table>
+        <tr>
+            <td><label>Enter Passenger Name : </label></td>
+            <td><input type="text" name="n1" placeholder="Enter Passenger Name"></td>
+        </tr>
+        <tr>
+            <td><label>Enter Your Age : </label></td>
+            <td><select name="Age" required>
+                <option value="1-10">1-10</option>
+                <option value="11-20">11-20</option>
+                <option value="21-30">21-30</option>
+                <option value="31-40">31-40</option>
+                <option value="41-50">41-50</option>
+            </select></td>
+        </tr>
+        <tr>
+            <td><label>Enter Your Gender : </label></td>
+            <td><input type="radio" id="Male" name="Gender" value="Male">
+            <label for="Male">Male</label>
+
+            <input type="radio" id="Female" name="Gender" value="Female">
+            <label for="Female">Female</label>
+            </td>
+        </tr>
+        <tr>
+            <td><label>Enter Your Source : </label></td>
+            <td><select name="source" required>
+                <option value="Delhi">Delhi</option>
+                <option value="Mumbai">Mumbai</option>
+                <option value="Bangalore">Bangalore</option>
+                <option value="Chennai">Chennai</option>
+                <option value="Kolkata">Kolkata</option>
+            </td>
+        </tr>
+        <tr>
+            <td><label>Enter Your Destination : </label></td>
+            <td><select name="destination" required>
+                <option value="Delhi">Delhi</option>
+                <option value="Mumbai">Mumbai</option>
+                <option value="Bangalore">Bangalore</option>
+                <option value="Chennai">Chennai</option>
+                <option value="Kolkata">Kolkata</option>
+            </tr>
+            <tr>
+                <td><label>Enter the Date of Travel : </label></td>
+                <td><input type="date" name="travel_date"></td>
+            </tr>
+            <tr>
+                <td>
+            <input type="submit" value="Book Ticket">
+            <input type="reset" value="Reset"></td>
+        </tr>
+        </table>
+    </form>
+</body>
+</html>

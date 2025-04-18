@@ -6,6 +6,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "P5",
+            "request": "launch",
+            "mainClass": "P5",
+            "projectName": "shreynigam"
+        },
+        {
+            "type": "java",
             "name": "Exception10",
             "request": "launch",
             "mainClass": "Exception10",

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="register.js">
+        <table>
+            <tr>
+                <td><label>Enter Your Name :</label></td>
+                <td><input type="text" name="n1" placeholder="Enter Your Name"></td>
+            </tr>
+            <tr>
+                <td><label>Enter Your Age :</label></td>
+                <td><input type="number" name="n2" min="15" max="40"></td>
+            </tr>
+            <tr>
+                <td><label> Enter Gender Here :</label></td>
+                <td><input type="radio" id="Male" name="Gender" value="Male">
+                <label for="Male">Male</label>
+                
+                <input type="radio" id="Female" name="Gender" value="Female">
+                <label for="Female">Female</label>
+                
+                <input type="radio" id="Others" name="Gender" value="Others">
+                <label for="Others">Others</label></td>
+            </tr>
+            <tr>
+                <td><label>Select Your Class : </label></td>
+               <td><select name="Class" required>
+                  <option value="1st">1st</option>
+                    <option value="2nd">2nd</option>
+                    <option value="3rd">3rd</option>
+                    <option value="4th">4th</option>
+                    <option value="5th">5th</option>
+                    <option value="6th">6th</option>
+                    <option value="7th">7th</option>
+                    <option value="8th">8th</option>
+                    <option value="9th">9th</option>
+                    <option value="10th">10th</option>
+                    <option value="11th">11th</option>
+                    <option value="12th">12th</option>
+                </select>
+            </td>
+            </tr>
+            <tr>
+                <td><label>Enter Your Email : </label></td>
+                <td><input type="text" name="n3" placeholder="Enter Your email"></td>
+            </tr>
+            <tr>
+                <td><label>Enter Your Phone No.: </label></td>
+                <td><input type="number" pattern="[7-9][0-9]{9} "required></td>
+            </tr>
+            <tr>
+            <td><input type="submit" value="Submit"></td>
+        </tr>
+        </table>
+    </form>
+</body>
+</html>
