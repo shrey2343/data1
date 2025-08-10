@@ -1,0 +1,135 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<script>
+let a=10;
+let b=0;
+let waiting = new Promise ((resolve,reject)=>{
+setTimeout(()=>{
+resolve(b=20);
+},3000);
+})
+waiting.then((data)=>{
+    b=data;
+    console.log(a+b);
+})
+
+</script>
+    
+</body>
+</html> -->
+
+
+<!-- 
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<script>
+
+let promise = new Promise ((resolve,reject)=>{
+    //server call taking time..
+    let flag=true;
+    if(flag){
+        resolve();
+    }
+    else{
+        reject();
+    }
+})
+    document.write("first")
+    document.write("Second")
+    promise.then(()=>{
+        document.write("promise resolved")
+    }).catch(()=>{
+        document.write("promise rejected")
+    })
+
+</script>
+    
+</body>
+</html> 
+ -->
+
+ <!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<script>
+
+let promise = new Promise ((resolve,reject)=>{
+    //server call taking time..
+    let flag=false;
+    if(flag){
+        resolve();
+    }
+    else{
+        reject();
+    }
+})
+    document.write("first")
+    document.write("Second")
+    promise.then(()=>{
+        document.write("promise resolved")
+    }).catch(()=>{
+        document.write("promise rejected")
+    }).finally(()=>{
+        document.write("ye to chalega hi")
+    })
+
+document.write("done");
+</script>
+    
+</body>
+</html> 
+ -->
+
+
+
+
+
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<script>
+function fetchData(){
+    return new Promise((resolve,reject)=>{
+        //delay....
+        setTimeout(()=>{
+            const success = false;
+            if(success){
+                resolve("bhaiya data aa gya")
+            }
+            else{
+                reject("data nahi aya")
+            }
+        },2000);
+
+    });
+}
+fetchData().then(r=>document.write(r)).catch(r=>document.write(r)).finally(r=>document.write("finally bhi aagya"));
+
+
+</script>
+    
+</body>
+</html> 
+

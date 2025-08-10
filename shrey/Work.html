@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <label>DOB1: <input type="date" id="dob1"></label><br> <br> <br>
+    <label>DOB2 <input type="date" id="dob2"></label><br> <br>  <br>
+    <button onclick="difference()">Click</button><br> <br> <br>
+    <p id="result"></p>
+    <script>
+        function difference() {
+            let dob1 = new Date(document.getElementById('dob1').value);
+            let dob2 = new Date(document.getElementById('dob2').value);
+
+            
+            if (dob1 > dob2) [dob1, dob2] = [dob2, dob1];
+
+            let years = dob2.getFullYear() - dob1.getFullYear();
+            let months = dob2.getMonth() - dob1.getMonth();
+            let days = dob2.getDate() - dob1.getDate();
+
+            if (days < 0) {
+                months--;
+                days += new Date(dob2.getFullYear(), dob2.getMonth(), 0).getDate();
+            }
+            if (months < 0) {
+                years--;
+                months += 12;
+            }
+
+            document.getElementById('result').textContent =
+                `Age difference is ${years} years, ${months} months, and ${days} days.`;
+        }
+    </script>
+</body>
+</html>

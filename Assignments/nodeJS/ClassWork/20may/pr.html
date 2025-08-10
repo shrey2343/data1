@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<script>
+function fetchData(){
+    var p= new Promise((resolve,reject)=>{
+        //delay....
+        setTimeout(()=>{
+            const success = false;
+            if(success){
+                resolve("bhaiya data aa gya")
+            }
+            else{
+                reject("data nahi aya")
+            }
+        },2000);
+
+    });
+    return p;
+}
+fetchData().then(r=>document.write(r)).catch(r=>document.write(r)).finally(r=>document.write("finally bhi aagya"));
+
+
+</script>
+    
+</body>
+</html> 
+

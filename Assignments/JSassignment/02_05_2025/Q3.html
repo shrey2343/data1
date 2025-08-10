@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let Jobs=[
+            { title: "Software Engineer", isRemote: true, isapplied:false },
+            { title: "Data Scientist", isRemote: false, isapplied:true },
+            { title: "Web Developer", isRemote: true, isapplied:false },
+            { title: "Project Manager", isRemote: false,isapplied:true  }
+        ];
+        Jobs.forEach((job) => {
+            if (job.isRemote && job.isapplied) {
+                console.log("You have applied for a remote job as " + job.title);
+            } else if (job.isRemote && !job.isapplied) {
+                console.log("You have not applied for a remote job as " + job.title);
+            } else if (!job.isRemote && job.isapplied) {
+                console.log("You have applied for a non-remote job as " + job.title);
+            } else if (!job.isRemote && !job.isapplied) {
+                console.log("You have not applied for a non-remote job as " + job.title);
+            } else {
+                console.log("You have not applied for any jobs");
+            }
+        });
+    </script>
+</body>
+</html>

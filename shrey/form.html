@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>document</title>
+</head>
+<body >
+<h1> Form Validation</h1>
+<form onsubmit="return  validate()" action="message.html">
+<label> Enter name </label>
+<input type="text" id="uname">
+<br><br>
+<label> Enter password </label>
+<input type="password" id="upwd" >
+<br><br>
+<label> Enter password again </label>
+<input type="password" id="rpwd" >
+<br><br>
+<label> Enter dob </label>
+<input type="date" id="dob" >
+<br><br>
+<label> Enter gender </label>
+Male:<input type="radio" id="gmale" >
+Female:<input type="radio" id="fmale" >
+<br>
+Accept Terms & Conditions:
+
+<input type="checkbox" id="c1">
+<br>
+<input type="submit">
+</form>
+<script>
+function validate(){
+var uname=document.getElementById('uname');
+var password=document.getElementById('upwd');
+var dob=document.getElementById('dob');
+console.log(dob.value)
+if(uname.value.trim()==""||password.value.trim()==""){
+alert("blank not allowed");
+return false;
+}
+if(password.value.length<8 || password.value.length>15){
+alert("check rules");
+return false;
+}
+if(!(password.value.match(/[A-Z]/))){
+alert("check rules for upper case");
+return false;
+}
+if(!(password.value.match(/[a-z]/))){
+alert("check rules for lower case");
+return false;
+}
+if(dob.value==""){
+alert("please select date");
+return false;
+}
+var bd=new Date(dob.value);
+var cd=new Date();
+var age=cd.getFullYear()-bd.getFullYear();
+console.log(age);
+
+if (age<=18||age>100){
+alert("wrong age");
+return false;
+}
+var rpwd=document.getElementById("rpwd");
+if(password.value!=rpwd.value)
+{
+alert("password mismatch")
+return false;
+}
+var m=document.getElementById("gmale");
+var f=document.getElementById("fmale");
+if(!(m.checked)&&!(f.checked)){
+alert("please select gender");
+return false;
+}
+
+
+var check1=document.getElementById("c1");
+if(!(check1.checked)){
+alert("accept terms & conditions");
+return false;
+}
+
+}
+</script>
+</body>
+
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Details</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <style>
+    body {
+      background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .card-custom {
+      background: #fff;
+      padding: 2rem;
+      border-radius: 1rem;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+      max-width: 500px;
+      width: 100%;
+    }
+    .card-custom h1 {
+      text-align: center;
+      font-weight: 700;
+      color: #4a00e0;
+      margin-bottom: 1rem;
+    }
+    .profile-pic {
+      display: block;
+      margin: 0 auto 1rem auto;
+      width: 120px;
+      height: 120px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 3px solid #4a00e0;
+    }
+    .btn-custom {
+      background-color: #4a00e0;
+      color: #fff;
+      border-radius: 2rem;
+      font-weight: 600;
+    }
+    .btn-custom:hover {
+      background-color: #3700b3;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card-custom">
+    <h1>Student Details</h1>
+    <img src="<%= student.imageUrl || 'https://via.placeholder.com/120' %>" alt="Profile Image" class="profile-pic" />
+
+    <h4 class="text-center mb-3"><%= student.name %></h4>
+
+    <p><strong>ID:</strong> <%= student.id %></p>
+    <p><strong>Email:</strong> <%= student.email %></p>
+    <p><strong>Course:</strong> <%= student.course %></p>
+    <p><strong>Age:</strong> <%= student.age %></p>
+    <p><strong>Date of Birth:</strong> <%= student.dob %></p>
+    <p><strong>Gender:</strong> <%= student.gender %></p>
+    <p><strong>Status:</strong> <%= student.status ? 'Active' : 'Inactive' %></p>
+    <p><strong>Attendance:</strong> <%= student.attendance %></p>
+    <p><strong>Marks:</strong> <%= student.marks %></p>
+    <p><strong>Total Fee:</strong> ₹<%= student.total_fee %></p>
+    <p><strong>Remaining Fee:</strong> ₹<%= student.remaining_fee %></p>
+
+    <div class="d-grid gap-2 mt-3">
+      <a href="/updateProfile/<%= student.id %>" class="btn btn-custom">Update Profile</a>
+      <a href="/payFee" class="btn btn-secondary rounded-pill">Pay Fee</a>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

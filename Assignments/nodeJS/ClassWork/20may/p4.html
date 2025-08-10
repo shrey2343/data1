@@ -1,0 +1,99 @@
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+       function getApp(){
+        return new Promise((resolve,reject)=>{
+            setTimeout(()=>{
+                console.log("getting app data");
+                resolve("java code");
+            },2000);
+        });
+       }
+      async function getDetails(){
+       await getApp();
+       await getApp();
+       await getApp();
+        console.log("completed");
+       }
+       getDetails();
+    </script>
+</body>
+</html> -->
+
+
+ <!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+       function getApp(){
+        return new Promise((resolve,reject)=>{
+            setTimeout(()=>{
+                console.log("getting app data");
+                resolve("Neend ko samjha lo apni");
+            },2000);
+        });
+       }
+      async function getDetails(){
+        try{
+      var msg = await getApp();
+      console.log(msg);
+       await getApp();
+       await getApp();
+        console.log("completed");
+       }
+    
+        catch(error){
+            console.log("error he",error);
+        }
+    }
+       getDetails();
+    </script>
+</body>
+</html>  -->
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function getData(id){
+            return new Promise((resolve,reject)=>{
+                setTimeout(()=>{
+                    console.log("data",id);
+                    resolve("success");
+                },2000);
+            });
+        
+        }
+        async function getAlldata(){
+            console.log("Waiting for Data 1");
+                await getData(1);
+                console.log("Waiting for Data 2");
+                await getData(2);
+                console.log("Waiting for Data 3");
+                await getData(3);
+                console.log("task completed");
+            
+        }
+    </script>
+</body>
+</html>

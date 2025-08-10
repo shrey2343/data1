@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            display: flex;
+            flex-direction: column;
+            align-items: center ;
+            background-color: rgb(186, 228, 228);
+        }
+        .full{
+            background-color: rgb(146, 142, 142);
+            width: 23%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            border-top: 12px;
+            border-radius: 50px;
+        }
+        button {
+      background-color: gray;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      cursor: pointer;
+      color: black;
+    }
+
+    button:hover {
+      background-color: blue;
+    }
+    input[type="text"] {
+      width: 194px; 
+      padding: 10px;
+      font-size: 16px;
+      border-radius: 45px;
+      background-color: "#"+"inp";
+      transition: border-color 0.3s, box-shadow 0.3s;
+      text-align: right;
+    }
+    h1{
+        background-color: aliceblue;
+        border-radius: 12px;
+        font-family:Arial, Helvetica, sans-serif;
+        font-style: italic;
+        
+    }
+    #reaction {
+      font-size: 24px;
+      text-align: center;
+      height: 30px;
+      margin-top: 5px;
+    }
+
+    </style>
+</head>
+<body>
+    <div class="full">
+    <h1>Calculator</h1><br> <br>
+    <input type="text" id="inp" size="27px" ><br><br>
+    
+<div>
+    <button>1</button>
+    <button>2</button>
+    <button>3</button>
+    <button>+</button>
+
+</div><br>
+<div>
+    <button>4</button>
+    <button>5</button>
+    <button>6</button>
+    <button>-</button>
+
+</div><br>
+<div>
+    <button>7</button>
+    <button>8</button>
+    <button>9</button>
+    <button>*</button>
+
+</div><br>
+<div>
+    <button>.</button>
+    <button>0</button>
+    <button>=</button>
+    <button>/</button>
+
+</div><br>
+<div>
+    <button>Clear</button>
+</div><br>
+</div>
+
+</body>
+<script>
+    const input = document.getElementById('inp');
+    const reaction = document.createElement("div");
+  reaction.id = "reaction";
+  input.insertAdjacentElement("afterend", reaction);
+    const buttons=document.querySelectorAll("button");
+    const inp=document.getElementById("inp");
+    buttons.forEach(button=>{
+        button.addEventListener('click',()=>{
+            if(button.textContent=="="){
+                inp.value=eval(inp.value);
+            }
+            else if(button.textContent=="Clear"){
+                inp.value=(" ");
+            }
+            else{
+                inp.value+=button.textContent
+            }
+
+            const val = parseFloat(input.value);
+      if (isNaN(val)) {
+        input.style.borderColor = "#ccc";
+        input.style.boxShadow = "none";
+        reaction.textContent = "🤔";
+      } else if (val < 0) {
+        input.style.borderColor = "red";
+        input.style.boxShadow = "0 0 10px red";
+        reaction.textContent = "⚠️ Negative!";
+      } else if (val === 0) {
+        input.style.borderColor = "orange";
+        input.style.boxShadow = "0 0 10px orange";
+        reaction.textContent = "🟡 Zero";
+      } else if (val > 0 && val <= 100) {
+        input.style.borderColor = "green";
+        input.style.boxShadow = "0 0 10px green";
+        reaction.textContent = "✅ Good";
+      } else {
+        input.style.borderColor = "blue";
+        input.style.boxShadow = "0 0 10px blue";
+        reaction.textContent = "🚀 Big Number!";
+      }
+        })
+    })
+</script>
+</html>

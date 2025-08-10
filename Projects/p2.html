@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    
+     <style>
+    * {
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+      background-color: black;
+    }
+
+    h1 {
+      color: rgb(44, 41, 41);
+      background-color: #fff;
+      width: 100%;
+      text-align: center;
+      padding: 15px 0;
+      font-size: 24px;
+      margin: 0;
+    }
+
+    #form1 {
+      background-color: white;
+      padding: 20px;
+      border-radius: 10px;
+      width: 90%;
+      max-width: 400px;
+      margin-top: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      background-color: aquamarine;
+    }
+
+    label {
+      font-weight: bold;
+    }
+
+    input[type="number"],
+    input[type="text"] {
+      padding: 10px;
+      border-radius: 6px;
+     
+    }
+
+    #btn {
+      padding: 10px;
+      
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    #toDoListDisplay {
+      margin-top: 20px;
+      width: 90%;
+      max-width: 400px;
+    }
+
+    .card {
+      display: flex;
+      flex-direction: column;
+      background-color: #e3f6ff;
+      padding: 15px;
+      margin-bottom: 10px;
+      border-radius: 8px;
+      position: relative;
+    }
+
+    .card p {
+      margin: 5px 0;
+    }
+
+    .card button {
+      
+      border: none;
+      color: white;
+      border-radius: 5px;
+      padding: 5px 10px;
+      margin-top: 8px;
+      cursor: pointer;
+      font-size: 14px;
+      align-self: flex-end;
+    }
+
+    
+  </style>
+</head>
+<body>
+    <form action="" id="form1">
+        
+        <label for="" class="lbl">Topic number</label>
+        <input type="number" id="tasknum"><br>
+
+         <label for="" class="lbl">Topic name</label>
+        <input type="text" id="name"><br>
+        
+       <input type="submit" title="Add" value="Add Task" id="btn" onclick="return saveData()" style="background-color: black;">
+
+      
+    </form>
+  <div id="toDoListDisplay"></div>
+   
+    <script>
+        function saveData(){
+            let number=document.getElementById("tasknum").value.trim()
+              let name=document.getElementById("name").value.trim()
+
+            if(name=="" && number==""){
+                alert("task and task number can't be blank")
+                return false;
+            }
+
+            let userList={
+                taskNum:number,
+                taskName:name
+            }
+
+            let data=JSON.stringify(userList);
+            localStorage.setItem(number,data);
+            alert("task successfully added");
+             document.getElementById("form1").reset();
+              listDisplay()
+        }
+
+        function listDisplay(){
+            let list=document.getElementById("toDoListDisplay")
+          list.innerHTML = "";
+
+
+            for(let i=0; i<localStorage.length;i++){
+                let key=localStorage.key(i)
+                let data=JSON.parse(localStorage.getItem(key))
+            
+
+            if(data && data.taskNum){
+                  list.innerHTML += `
+            <div class="card" style="margin: 10px; padding: 10px; background: #eee; border-radius: 8px;">
+              <p><strong>Task-number:</strong> ${data.taskNum}</p>
+              <p><strong>Task-name:</strong> ${data.taskName}</p>
+           
+              <button class="delete-btn" onclick="deleteList('${key}')">Delete</button>
+            </div>
+          `;
+            }
+        }
+    }
+
+          function deleteList(key) {
+      localStorage.removeItem(key);
+      alert("List has been deleted!");
+      listDisplay();
+    }
+
+    window.onload = listDisplay;
+
+    </script>
+</body>
+</html>
+
+

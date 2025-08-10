@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let trips = [
+            { destination: "Amsterdam", isBooked: true, isInternational:true },
+            { destination: "Russia", isBooked: false, isInternational: true},
+            { destination: "Bihar", isBooked: true, isInternational:false },
+            { destination: "Ujjain", isBooked: false, isInternational:false }
+        ];
+        trips.forEach((trip) => {
+            if (trip.isBooked && trip.isInternational) {
+                console.log("Your trip is booked and it is international to " + trip.destination);
+            } else if (trip.isBooked && !trip.isInternational) {
+                console.log("Your trip is booked and it is domestic to " + trip.destination);
+            } else if (!trip.isBooked && trip.isInternational) {
+                console.log("Your trip is not booked and it is international to " + trip.destination);
+            } else if (!trip.isBooked && !trip.isInternational) {
+                console.log("Your trip is not booked and it is domestic to " + trip.destination);
+            } else {
+                console.log("Your trip is not booked");
+            }
+        });
+    </script>
+    
+</body>
+</html>

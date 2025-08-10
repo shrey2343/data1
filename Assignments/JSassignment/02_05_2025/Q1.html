@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let orders = [
+            { dish:"Burger",isdelivered:true,isveg:true},
+            { dish:"Pizza",isdelivered:true,isveg:true},
+            { dish:"Tandoori chicken",isdelivered:false,isveg:false},
+            { dish:"biryani",isdelivered:true,isveg:false},
+            ]
+            orders.forEach((order) => {
+                if (order.isdelivered && order.isveg) {
+                    console.log("your order is delivered and it is veg"+" "+order.dish);
+                }
+                else if(order.isdelivered && !order.isveg){
+                    console.log("your order is delivered and it is non-veg"+" "+order.dish);
+                }
+        else if(!order.isdelivered && order.isveg){
+                    console.log("your order is not delivered and it is veg"+" "+order.dish);
+                }
+                else if(!order.isdelivered && !order.isveg){
+                    console.log("your order is not delivered and it is non-veg"+" "+order.dish);
+                }
+                
+                else{
+                    console.log("your order is not delivered");
+                }
+            });
+
+
+   </script>
+</body>
+</html>

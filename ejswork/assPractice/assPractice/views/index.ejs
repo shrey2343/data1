@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>List of users</h1>
+
+    <form action="/" method="get">
+        <label for="">Search user</label>
+        <input type="text" name="search">
+
+        <button type="submit">Search</button>
+    </form>
+
+    <form action="/" method="get">
+        
+        <select name="sortField">
+            <option value="id">Sort by Id</option>
+            <option value="name">Sort by name</option>
+            <option value="email">Sort by email</option>
+        </select>
+
+        <select name="sortOrder">
+            <option value="asc">Ascending</option>
+            <option value="desc">descending</option>
+        </select>
+
+        <button type="submit">apply</button>
+    </form>
+
+    <a href="/giveadd">Add new user</a>
+
+    <table border="1">
+        <tr>
+            <th>Id</th>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Actions</th>
+        </tr>
+
+        <% result.forEach(user=>{ %>
+        <tr>
+            
+
+                <td><%=user.id %></td>
+                <td><%=user.name %></td>
+                <td><%=user.email %></td>
+
+                <td>
+
+                    <a href="/giveedit/<%= user.id %>">EDIT</a>
+                    <a href="/delete/<%= user.id %>">DELETE</a>
+                </td>
+
+        </tr>
+
+        <%}) %>
+    </table>
+</body>
+</html>
